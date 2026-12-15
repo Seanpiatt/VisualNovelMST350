@@ -482,4 +482,4 @@ label austin_end:
 
     stop music fadeout 1.0
 
-    return
+    jump final_start
