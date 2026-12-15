@@ -47,7 +47,8 @@ label final_start:
     s "I had the strangest dream."
     s "Oh... I must have dozed off while visiting Rowan..."
     "{i} Rowan is laying on the hospital bed {/i}"
-
+    s"...for a second I forgot."
+    s "that this is the reality we are living in..."
     s "..."
     show sam happy talking cyan at far_left
     s "Say Rowan, you are late for lunch you better wake up now!"
