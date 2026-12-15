@@ -71,7 +71,7 @@ label ibrahim_start:
     r "But from afar.. everything seems so still."
 
     s "You think too much sometimes, Rowan."
-    r "Hmph. Hey!"
+    r "Hmph."
     r "It's not a bad thing to take a glance at the big picture sometimes."
 
     s "But don't think too deep.. you might end up getting stuck in a thought hole.."
@@ -80,7 +80,7 @@ label ibrahim_start:
     scene bg moon ibrahim with dissolve
     play sound "audio/moon_whoosh.mp3"
     show sam talking ibrahim at far_left
-    show rowan happy ibrahim at far_right
+    show rowan happy ibrahim a  t far_right
 
     # Beat 4: Find the portal and leave
     s "There it is! The portal!"
