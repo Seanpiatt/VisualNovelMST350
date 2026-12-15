@@ -10,6 +10,7 @@ label ibrahim_start:
 
     # Beat 1: Arrival
     scene bg moon ibrahim
+    play music "audio/moon_ambient.mp3" fadein 2.0 volume 0.6
     show sam scared ibrahim at far_left
     show rowan scared ibrahim at far_right
     s "I CAN'T BREATHE!! There is barely any air in here"
@@ -61,6 +62,7 @@ label ibrahim_start:
     r "I almost didn't see it there. Seems to be very submerged within the floor.."
     b "Let's get some fresh air and get out of here!!"
 
+    stop music fadeout 2.0
     scene black
     "They jump through the portal in the crack of the floor."
     "Where will their adventure lead to next?"
