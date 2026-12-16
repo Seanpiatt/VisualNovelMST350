@@ -2,3 +2,6 @@ Ibrahim's assets (Moon dimension)
 
 bg moon ibrahim.jpg: https://images.nasa.gov/details/as11-37-5458 (Apollo 11 photo AS11-37-5458, cropped to 1920x1080) (NASA, public domain)
 Sam and Rowan sprites (sam/rowan ... ibrahim.png): drawn by Ibrahim
+bg earth ibrahim.jpg: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000496/GSFC_20171208_Archive_e000496~orig.png (NASA Goddard archive image GSFC_20171208_Archive_e000496, public domain; padded with black to 1920x1080)
+moon_ambient.mp3: https://pixabay.com/music/ambient-space-590393/ (Pixabay, creator Luceris, Pixabay Content License)
+moon_whoosh.mp3: https://pixabay.com/sound-effects/film-special-effects-simple-whoosh-02-433006/ (Pixabay, creator Dragon Studio, Pixabay Content License)
