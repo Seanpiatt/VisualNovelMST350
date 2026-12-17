@@ -123,10 +123,8 @@ label rest_a:
     "Rowan's headache clears up."
     "A few hours pass by, and the sun sets."
 
-    show sam happy talking cyan at left with dissolve
     s "I see a bench nearby. Wanna pull over and take a break?"
 
-    show rowan neutral talking cyan at right with dissolve
     r "Sure."
 
     s "I'll take the wheel after this."
@@ -143,21 +141,15 @@ label rest_b:
     "Rowan's headache clears up."
     "A few hours pass by, and the sun sets."
 
-    show sam happy talking cyan at left with dissolve
     s "I see a bench nearby. Wanna pull over and take a break?"
 
-    show rowan joy cyan at right with dissolve
     r "zzz..."
-    show rowan neutral talking cyan
     r "...wh- what? Oh. Yeah. Sure, let's do that."
 
-    show sam sad talking cyan
     s "Ah, sorry to wake you up."
 
-    show rowan happy talking cyan
     r "No problem, I rested well. I'll take your place after."
 
-    show sam happy talking cyan
     s "Okay."
 
     jump bench
