@@ -70,7 +70,7 @@ label final_start:
     s "It wasn't very good haha."
     show sam happy talking cyan at far_left
     s "We were then transferred to a sheet of paper, where we almost died to an eraser!"
-    s "However, we mangaed to make it out alive. That fear brought us closer together."
+    s "However, we managed to make it out alive. That fear brought us closer together."
     show sam joy cyan at far_left
     s "While I could of done without the fear, I really liked how we stuck it out and survived."
     show sam happy talking cyan at far_left
@@ -85,15 +85,12 @@ label final_start:
     s "Those dreams felt so vivid... I can't help but feel you were there with me..."
     s "No... that would be impossible."
     scene ending-1
-    s "{i} Sam looks longingly at Rowan{/i}"
     s "..."
     s "......"
-    scene ending-2
     s "I miss you so much Rowan..."
     s "........."
-    scene ending-1
-    s "...Huh?"
-    "{i}Sam notices the postcards in Rowans hand.{/i}"
+    s "{i}Sam notices the postcards in Rowans hand.{/i}"
+    s "...Huh?!"
     s "What are these?..."
     s "Oh!.. are these the... postcards?"
     s "{i} Sam shuffles around the bed to look at them.{/i}"
@@ -118,57 +115,43 @@ label final_start:
     scene ending-4
     r "{i}Rowan opens their eyes and looks to Sam {/i}"
     r "...Sam?"
-    scene ending-5
     s "Rowan!"
     s "{i}Tears stream down Sam's face{/i}"
-    scene ending-4
     r "Thank you... Sam."
-    scene ending-2
     s "... I should be thanking you. You were the one that brought so much light in my world."
     s "I don't think I can live without you."
-    scene ending-3
     r "Sam..."
     r "I can't stay."
-    scene ending-2
     s "{i}Rowan!{/i}"
     s "Please don't leave..."
-    scene ending-3
     r "Sam... I don't have much time..."
-    scene ending-2
     s "This isn't fair. You can't leave..."
-    scene ending-4
+    scene ending-6
     r "{i}Rowan wipes away some of Sam's tears.{/i}"
     r "Listen... Sam..."
     r "I want you to please live on."
     r "You have to stay strong and keep living."
     r "Can you do that for me?"
-    scene ending-5
-    s"...{i}sniff{/i}. I don't know if I can..."
+    s "...{i}sniff{/i}. I don't know if I can..."
     scene ending-4   
     r "I know it will be hard."
     r "I want you to live for yourself."
     r "Not for me. Not for anyone else."
     r "For you."
-    scene ending-5
     s "...{i}sniff{/i}... But it won't be the same without you..."
-    scene ending-4
     r "It doesn't have to be the same."
     r "You just have to keep going."
     s "..."
     r "Sam."
     r "Please."
-    scene ending-5
+    scene ending-7
     s "...{w=0.5}Okay."
     s "I'll keep living. I promise."
-    scene ending-4
     r "Thank you,{w=0.5} Sam."
     r "I love you."
-    scene ending-5
     s "I...{w=0.5}I love you t-too..."
-    scene ending-6
     r "I can finally..."
     stop music
-    scene ending-7
     r "..."
     scene ending-8
     r "{i} And Rowan peacfully... {/i}"
