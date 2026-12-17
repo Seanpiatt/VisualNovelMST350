@@ -45,7 +45,7 @@ label final_start:
     s "Was I sleeping?"
     s "I had the strangest dream."
     s "Oh... I must have dozed off while visiting Rowan..."
-    scene ending-1
+    scene ending-1 with dissolve
     "{i} Rowan is laying on the hospital bed {/i}"
     s"...for a second I forgot."
     s "That this is the reality we are living in..."
@@ -89,6 +89,10 @@ label final_start:
     s "......"
     s "I miss you so much Rowan..."
     s "........."
+    scene ending-1:
+        zoom 2
+        yalign 0.5
+        xalign 0.7
     s "{i}Sam notices the postcards in Rowans hand.{/i}"
     s "...Huh?!"
     s "What are these?..."
@@ -122,6 +126,7 @@ label final_start:
     s "I don't think I can live without you."
     r "Sam..."
     r "I can't stay."
+    scene ending-5
     s "{i}Rowan!{/i}"
     s "Please don't leave..."
     r "Sam... I don't have much time..."
@@ -154,7 +159,7 @@ label final_start:
     stop music
     r "..."
     scene ending-8
-    r "{i} And Rowan peacfully... {/i}"
+    r "{i} And Rowan peacefully... {/i}"
     scene final_black_screen
     play sound "audio/final_heartbeat_flatline.mp3"
     r "..."
