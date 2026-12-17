@@ -122,6 +122,7 @@ label final_start:
     s "I don't think I can live without you."
     r "Sam..."
     r "I can't stay."
+    scene ending-5
     s "{i}Rowan!{/i}"
     s "Please don't leave..."
     r "Sam... I don't have much time..."
@@ -154,7 +155,7 @@ label final_start:
     stop music
     r "..."
     scene ending-8
-    r "{i} And Rowan peacfully... {/i}"
+    r "{i} And Rowan peacefully... {/i}"
     scene final_black_screen
     play sound "audio/final_heartbeat_flatline.mp3"
     r "..."
