@@ -30,7 +30,7 @@ transform far_right:
     xcenter 0.8
     yalign 1.0
 
-label start:
+label final_start:
 
     # Show a background. This uses a placeholder by default, but you can
     # add a file (named either "bg room.png" or "bg room.jpg") to the
@@ -93,7 +93,6 @@ label start:
     s "........."
     scene ending-1
     s "...Huh?"
-    s "What are these?"
     "{i}Sam notices the postcards in Rowans hand.{/i}"
     s "What are these?..."
     s "Oh!.. are these the... postcards?"

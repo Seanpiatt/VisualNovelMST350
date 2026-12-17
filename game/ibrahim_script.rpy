@@ -80,7 +80,7 @@ label ibrahim_start:
     scene bg moon ibrahim with dissolve
     play sound "audio/moon_whoosh.mp3"
     show sam talking ibrahim at far_left
-    show rowan happy ibrahim a  t far_right
+    show rowan happy ibrahim at far_right
 
     # Beat 4: Find the portal and leave
     s "There it is! The portal!"

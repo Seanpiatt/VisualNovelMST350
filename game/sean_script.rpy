@@ -38,7 +38,7 @@ label sean_start:
 
     scene bg sean
     play sound "page sean.mp3" volume 0.8
-    play music "seanbck.mp3" volume 0.1
+    play music "seanbck.mp3" volume 0.2
 
     # These display lines of dialogue.
     "{i}Just a totally normal piece of paper...{i}"

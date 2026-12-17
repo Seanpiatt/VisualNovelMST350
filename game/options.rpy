@@ -12,7 +12,7 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("Visual Novel MST 350")
+define config.name = _("Sam and Rowan's Portal Adventure")
 
 
 ## Determines if the title given above is shown on the main menu screen. Set

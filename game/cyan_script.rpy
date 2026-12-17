@@ -11,7 +11,7 @@ transform cyan_zoom_fullscreen:
 
 # The game starts here.
 
-label start_cyan:
+label start:
     scene black screen cyan at cyan_zoom_fullscreen
     show portal cyan
     with fade
